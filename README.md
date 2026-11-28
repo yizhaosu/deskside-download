@@ -41,3 +41,20 @@
 ---
 
 由设计师 Studio Su 制作。这个仓库只放安装包，不含源代码。
+
+## English
+
+**Deskside** is a Mac workspace for freelance designers. Today, Work, Snippets, Notes, Archive and Tools sit on one grid. Press J to jot something down and it gets sorted into tasks, deadlines and notes. Open it and you know what to do today. The interface comes in English and Chinese (switch in Look › Language). Everything stays on your own computer.
+
+- **Today**: put tasks on a timeline and tick them off; this month's income and who still owes you live here too.
+- **Work**: a timeline for each project shows how many days are left; clients who go quiet get a reminder to chase.
+- **Snippets**: delivery notes, revision rules, file naming. Save once, copy with a click.
+- **Notes**: drop thoughts in, clear them weekly.
+- **Archive**: posters, screenshots, a line of text, laid out as a wall. Drag images in and resize from the corner.
+- **Tools**: your usual sites, one click away. Press ⌘K to search everything.
+
+**Install**: download from [Releases](https://github.com/yizhaosu/deskside-download/releases/latest) (`apple` for M1–M5, `intel` for Intel; macOS 11+), open the .dmg and drag Deskside into Applications. It isn't signed by Apple yet, so the first launch is blocked once:
+
+- macOS 15+: click Done, then System Settings › Privacy & Security › Open Anyway.
+- macOS 14 and earlier: Control-click the app in Applications and choose Open.
+- "Damaged" warning: run `xattr -cr /Applications/案头.app` in Terminal, then open it again.
