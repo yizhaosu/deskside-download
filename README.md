@@ -4,7 +4,7 @@
 
 <p align="center">给自由设计师的工作台 · Mac 应用 · 内容只存在你自己的电脑上</p>
 
-<p align="center"><a href="https://github.com/yizhaosu/deskside-download/releases/latest"><b>下载最新版</b></a> · <a href="https://deskside.studiosu.net">介绍和体验码</a></p>
+<p align="center"><a href="https://github.com/yizhaosu/deskside-download/releases/latest"><b>下载最新版</b></a> · <a href="https://deskside.studiosu.net">介绍和解锁码</a></p>
 
 ![案头首页](images/app.jpg)
 
@@ -36,7 +36,7 @@
    - **macOS 14 及更早**：在「应用程序」里按住 Control 点「案头」，选「打开」。
    - **提示「已损坏」**：打开「终端」，粘贴 `xattr -cr /Applications/案头.app` 回车，再双击打开。
 
-基础功能一直免费。「海」「苔」「纸」配色和单独改色可以用体验码解锁，领码见 [deskside.studiosu.net](https://deskside.studiosu.net)。
+免费版不限时：最多 3 个进行中的项目，配色有「原色」「夜」，其他功能都能用。¥28 买断一次，项目不限个数，加上「钱」（报价、收款、本月进账）、全部配色和单独改色，以后的更新也都包含。解锁码怎么领见 [deskside.studiosu.net](https://deskside.studiosu.net)。
 
 ---
 
@@ -58,3 +58,5 @@
 - macOS 15+: click Done, then System Settings › Privacy & Security › Open Anyway.
 - macOS 14 and earlier: Control-click the app in Applications and choose Open.
 - "Damaged" warning: run `xattr -cr /Applications/案头.app` in Terminal, then open it again.
+
+**Free and paid**: the free version has no time limit and covers everything except: up to 3 projects in progress, and only the Original and Night themes. A one-time $4.99 unlock adds unlimited projects, Money (quotes, payments, monthly income), every theme and custom colours, plus all future updates. See [deskside.studiosu.net](https://deskside.studiosu.net) for unlock codes.
